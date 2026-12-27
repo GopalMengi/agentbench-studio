@@ -1,5 +1,14 @@
 # AgentBench Studio — Tool Policy Evaluation
 
+<!-- live-demo-start -->
+[![Live Demo](https://img.shields.io/badge/Live-Demo-16a34a?style=for-the-badge)](https://gopal-agentbench-studio.onrender.com)
+
+**Interactive application:** [AgentBench Studio](https://gopal-agentbench-studio.onrender.com)
+
+The hosted demo may take a moment to wake up after inactivity.
+<!-- live-demo-end -->
+
+
 **Version 0.3 update.** V3 adds adaptive verification, 180 matched task-condition variants per policy, silent-stale failure analysis, per-policy traces and CSV export. See the parent PORTFOLIO_V3_UPGRADE.md for the latest commands and methodology. The original V2 descriptions below describe the retained baseline; not all optional extensions are executed.
 
 **Runnable independent portfolio MVP · version 0.2**. The baseline uses CPU and original synthetic data. No company/thesis data, no API key or external downloads are needed for the tested default mode.
