@@ -1,0 +1,65 @@
+{
+  "dataset": "60 seeded synthetic inventory tasks; 20 clean, 20 transient timeout, 20 stale cache. Deterministic policies, not LLM benchmarks.",
+  "results": [
+    {
+      "method": "direct",
+      "n": 60,
+      "success": 0.7166666666666667,
+      "mean_calls": 0.0,
+      "by_fault": {
+        "clean": 0.65,
+        "timeout": 0.75,
+        "stale": 0.75
+      },
+      "mean_latency_ms": 0.0001
+    },
+    {
+      "method": "reactive",
+      "n": 60,
+      "success": 0.3333333333333333,
+      "mean_calls": 1.0,
+      "by_fault": {
+        "clean": 1.0,
+        "timeout": 0.0,
+        "stale": 0.0
+      },
+      "mean_latency_ms": 0.0015
+    },
+    {
+      "method": "planner",
+      "n": 60,
+      "success": 0.6666666666666666,
+      "mean_calls": 1.33,
+      "by_fault": {
+        "clean": 1.0,
+        "timeout": 1.0,
+        "stale": 0.0
+      },
+      "mean_latency_ms": 0.001
+    },
+    {
+      "method": "verifier",
+      "n": 60,
+      "success": 1.0,
+      "mean_calls": 2.33,
+      "by_fault": {
+        "clean": 1.0,
+        "timeout": 1.0,
+        "stale": 1.0
+      },
+      "mean_latency_ms": 0.001
+    },
+    {
+      "method": "adaptive",
+      "n": 60,
+      "success": 1.0,
+      "mean_calls": 1.67,
+      "by_fault": {
+        "clean": 1.0,
+        "timeout": 1.0,
+        "stale": 1.0
+      },
+      "mean_latency_ms": 0.001
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "dataset": "60 seeded states with a stale response incorrectly marked current. This violates adaptive policy assumptions; authoritative verification still works by design.",
+  "results": [
+    {
+      "method": "direct",
+      "n": 60,
+      "success": 0.7166666666666667
+    },
+    {
+      "method": "reactive",
+      "n": 60,
+      "success": 0.0
+    },
+    {
+      "method": "planner",
+      "n": 60,
+      "success": 0.0
+    },
+    {
+      "method": "verifier",
+      "n": 60,
+      "success": 1.0
+    },
+    {
+      "method": "adaptive",
+      "n": 60,
+      "success": 0.0
+    }
+  ]
+}
